@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4668a047a5274a048a5d74f3887d09d0
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 193578
+  packageName: Pro Basketball Court
+  packageVersion: 1.02
+  assetPath: Assets/BasketballCourt/balls/materials/URP/basketball_URP.mat
+  uploadId: 451930

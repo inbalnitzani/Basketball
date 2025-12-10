@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: bd70e1bf5f30fc442b7d17a26c7a511d
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 193578
+  packageName: Pro Basketball Court
+  packageVersion: 1.02
+  assetPath: Assets/BasketballCourt/prefab/basketball_URP.prefab
+  uploadId: 451930
