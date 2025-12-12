@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 618231915216776947}
   - component: {fileID: -1421743840490960792}
   - component: {fileID: -8985439120391444454}
+  - component: {fileID: 7714490175626794782}
   m_Layer: 0
   m_Name: basketball
   m_TagString: Untagged
@@ -150,3 +151,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   secToLive: 5
+--- !u!114 &7714490175626794782
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3683769287795526855}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2762ca8507524274f94502a0d8f7e7f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
